@@ -4,6 +4,20 @@
     box-sizing: border-box;
 }
 
+body{
+     font-family: "Roboto", sans-serif;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+:root {
+  --main-color-light: #9A54BC;
+}
+
 .topPurple {
     width: 100%;
     height: 40px;
@@ -49,8 +63,8 @@
     border-radius: 5px;
     font-size: 12px;
     font-weight: 700px;
-    border: 2px solid #9A54BC;
-    color: #9A54BC;
+    border: 2px solid var(--main-color-light);
+    color: var(--main-color-light);
     cursor: pointer;
 }
 
@@ -66,9 +80,9 @@ button {
 }
 
 .firstSection {
-    display: flex;
+    /* display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: center; */
     flex-direction: column;
     height: 300px;
     row-gap: 23px;
@@ -95,4 +109,32 @@ letter-spacing: 1.2;
 .firstSection button:hover {
     background-color: transparent;
     color: wheat;
+}
+
+.sectionEllipses {
+    background-color: lightgreen;
+    height: 500px;
+
+}
+
+.absolute {
+    position: absolute;
+}
+
+.ellipseSmall{
+    top: 75px;
+}
+
+.phone {
+    top: 85px;
+}
+
+.phonelogo{
+    top: 159px
+}
+
+.buttonSectionEllepses{
+    top: 370px;
+    padding: 5px, 10px;
+
 }
