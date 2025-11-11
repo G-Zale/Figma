@@ -69,20 +69,17 @@ body{
 }
 
 .headerButton:hover {
-    background-color:  #9A54BC;
-    color: wheat;
+    background-color: var(--main-color-light);
+    color: white;
 }
 
-button {
+/* button {
     background-color: #9A54BC;
     border: 2px solid #9A54BC;
-    color: wheat;
-}
+    color: white;
+} */
 
 .firstSection {
-    /* display: flex;
-    justify-content: center;
-    align-items: center; */
     flex-direction: column;
     height: 300px;
     row-gap: 23px;
@@ -97,9 +94,9 @@ letter-spacing: 1.2;
 
 .firstSection button {
     padding: 10px;
-    background-color: #9A54BC;
-    border: 1px solid #9A54BC;
-    color: wheat;
+    background-color: var(--main-color-light);
+    border: 1px solid var(--main-color-light);
+    color: white;
     border-radius: 3px;
     font-size: 12px;
    cursor: pointer;
@@ -108,13 +105,12 @@ letter-spacing: 1.2;
 
 .firstSection button:hover {
     background-color: transparent;
-    color: wheat;
+    color: white;
 }
 
 .sectionEllipses {
-    background-color: lightgreen;
+    position: relative;
     height: 500px;
-
 }
 
 .absolute {
@@ -129,12 +125,21 @@ letter-spacing: 1.2;
     top: 85px;
 }
 
-.phonelogo{
-    top: 159px
+.phoneLogo{
+    top: 195px
 }
 
-.buttonSectionEllepses{
+.buttonSectionElipses{
     top: 370px;
-    padding: 5px, 10px;
+    padding: 5px 10px;
+    color: var(--main-color-light);
+    border: 2px solid var(--main-color-light);
+    background-color: white;
+    border-radius: 3px;
+    cursor: pointer;    
+}
 
+.buttonSectionElipses:hover {
+    background-color: var(--main-color-light);
+    color: white;
 }
