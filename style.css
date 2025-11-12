@@ -143,3 +143,54 @@ letter-spacing: 1.2;
     background-color: var(--main-color-light);
     color: white;
 }
+
+.sectionIcons {
+    flex-direction: column;
+    gap: 50px;
+}
+
+.contentIcons {
+    justify-content: space-between;
+    width: 70%;
+}
+
+.sectionCollabHelp {
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.collabHelpMainContainer {
+    height: 400px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.collabHelpLeftContainer {
+    background-color: blue;
+    height: 500px;
+    width: 500px;
+    margin: 16px 0 0 0;
+    flex-direction: column;
+   justify-content: flex-start;
+}
+
+.collabhelpButtonContainer {
+    width: 100%;
+    /* justify-content: row; */
+    padding: 3px;
+}
+
+.collabhelpButtonContainer button {
+    width: 50%;
+    background-color: white;
+    border: 2px solid white;
+    padding-top: 3px ;
+    padding-bottom: 5px;
+
+}
+
+.collabhelpButtonContainer button:hover {
+    background-color: #60267F;
+    color: white;
+    cursor: pointer;
+}
