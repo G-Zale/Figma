@@ -6,6 +6,7 @@
 
 body{
      font-family: "Roboto", sans-serif;
+     height: 500vh;
 }
 
 .flex {
@@ -16,16 +17,17 @@ body{
 
 :root {
   --main-color-light: #9A54BC;
+  --main-color-dark: #60267F;
 }
 
 .topPurple {
     width: 100%;
-    height: 40px;
+    height: 20px;
     text-align: center;
     background-color: #60267F;
     color: #ffffff;
     font-size: 10px;
-    padding: 5px 0 0 0;
+    padding: 3px 0 0 0;
 }
 
 .topHeader {
@@ -62,7 +64,7 @@ body{
     background-color: transparent;
     border-radius: 5px;
     font-size: 12px;
-    font-weight: 700px;
+    font-weight: 700;
     border: 2px solid var(--main-color-light);
     color: var(--main-color-light);
     cursor: pointer;
@@ -72,12 +74,6 @@ body{
     background-color: var(--main-color-light);
     color: white;
 }
-
-/* button {
-    background-color: #9A54BC;
-    border: 2px solid #9A54BC;
-    color: white;
-} */
 
 .firstSection {
     flex-direction: column;
@@ -89,11 +85,11 @@ body{
 font-size: 56px;
 text-align: center;
 color: #2B0236;
-letter-spacing: 1.2;
+letter-spacing: 1.2px;
 }
 
 .firstSection button {
-    padding: 10px;
+    padding: 15px;
     background-color: var(--main-color-light);
     border: 1px solid var(--main-color-light);
     color: white;
@@ -105,7 +101,7 @@ letter-spacing: 1.2;
 
 .firstSection button:hover {
     background-color: transparent;
-    color: white;
+    color: #9A54BC;
 }
 
 .sectionEllipses {
@@ -150,24 +146,36 @@ letter-spacing: 1.2;
 }
 
 .contentIcons {
-    justify-content: space-between;
+    justify-content: space-evenly;
     width: 70%;
 }
 
+.containerIcons img:not(.icon4,.icon5) {
+    width: 100px; 
+}    
+
+.icone4 {
+    width: 57px;
+}
+
+.icone5 {
+    height: 68px;
+}
+
+
 .sectionCollabHelp {
     flex-direction: column;
-    margin-top: 50px;
+    margin-top:100px;
 }
 
 .collabHelpMainContainer {
-    height: 400px;
-    width: 100%;
+    width: 80%;
     align-items: flex-start;
+    margin-top: 45px;
+    justify-content: space-evenly;
 }
 
 .collabHelpLeftContainer {
-    background-color: blue;
-    height: 500px;
     width: 500px;
     margin: 16px 0 0 0;
     flex-direction: column;
@@ -176,21 +184,108 @@ letter-spacing: 1.2;
 
 .collabhelpButtonContainer {
     width: 100%;
-    /* justify-content: row; */
     padding: 3px;
-}
+    border-radius: 3px;
+    /* // box.shadow.css -internet */
+box-shadow: -2px 7px 8px -4px rgba(204,199,199,0.49);
+-webkit-box-shadow: -2px 7px 8px -4px rgba(204,199,199,0.49);
+-moz-box-shadow: -2px 7px 8px -4px rgba(204,199,199,0.49);
+  }
 
 .collabhelpButtonContainer button {
     width: 50%;
     background-color: white;
     border: 2px solid white;
-    padding-top: 3px ;
-    padding-bottom: 5px;
+    padding: 7px;
+    border-radius: 3px;
+    font-weight: 600;
+
 
 }
 
 .collabhelpButtonContainer button:hover {
-    background-color: #60267F;
+    background-color: var(--main-color-dark);
+    border: 4px solid var(--main-color-light);
     color: white;
     cursor: pointer;
 }
+
+.collabhelpTextContainer {
+    flex-direction: column;
+    gap: 10px;
+    width: 95%;
+    margin-top: 45px;
+}
+
+.collabhelpTextContainer p {
+    background-color: #F2F2F2;
+    text-align: left;
+    width: 100%;
+    /* padding: 1.8em 1em;
+    padding: 1.8rem 1rem; */
+    padding: 28.8px 16px; 
+}
+
+.semiBold {
+    font-weight: 500;
+    letter-spacing: 1.1px;
+}
+
+.collabHelpImg img{
+    width: 300px;
+}
+
+.sectionVideo {
+    margin-top: 100px;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.sectionVideo p{
+    width: 70%;
+    text-align: center;
+}
+
+.sectionVideo iframe {
+    min-width: 900px;
+    height: 700px;
+    border: 4px solid blue ;
+    border-radius: 30px;
+}
+
+.ProjectsDone {
+    margin-top: 100px;
+    flex-direction: column;
+}
+
+.cardContainer {
+    margin-top: 40px;
+    width: 90%;
+    justify-content: space-evenly;
+}
+
+.card {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+ 
+}
+
+.cardContainer img {
+    width: 400px;
+    height: 300px;
+}
+
+.card p{
+    color: var(--main-color-dark);
+    font-weight: 600;
+    padding-left: 15px;
+    font-size: 18px;
+}
+
+.card span{
+    font-weight: 400;
+    padding-left: 15px;
+}
+ 
